@@ -1,3 +1,3 @@
 # SORBONNE_M2IMTE
 
-Modification du ReadME
+Modification du README
